@@ -48,7 +48,7 @@ CineMArkSPA is a modern web application (SPA - Single Page Application) designed
 
 1. **Clone the project:**
 ```bash
-git clone <repository-url>
+git clone https://github.com/cesarvega1/Prueba_Desempe-o_JS/tree/main/CineMarkSPA
 cd CineMArkSPA
 ```
 
