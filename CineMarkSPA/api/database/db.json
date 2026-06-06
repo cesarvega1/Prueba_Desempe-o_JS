@@ -1,0 +1,159 @@
+{
+  "users": [
+    {
+      "name": "Cesar",
+      "lastName": "Vega",
+      "email": "cesarvega@gmail.com",
+      "password": "123456",
+      "role": [
+        "ADMIN"
+      ],
+      "id": 2
+    },
+    {
+      "name": "Cesar",
+      "lastName": "Admin",
+      "email": "cesar10@gmail.com",
+      "password": "123456",
+      "role": [
+        "USER"
+      ],
+      "id": 3
+    }
+  ],
+  "peliculas": [
+    {
+      "id": 1,
+      "titulo": "Dune: Parte Dos",
+      "genero": "Ciencia Ficción",
+      "duracion": 166,
+      "sinopsis": "Paul Atreides se une a los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia.",
+      "clasificacion": "PG-13",
+      "imagen": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Oppenheimer",
+      "genero": "Drama / Historia",
+      "duracion": 180,
+      "sinopsis": "La apasionante historia del físico J. Robert Oppenheimer y su papel en el desarrollo de la bomba atómica.",
+      "clasificacion": "R",
+      "imagen": "https://www.magnumphotos.com/wp-content/uploads/2019/05/cortex/par196080.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "El Señor de los Anillos: La Guerra de los Rohirrim",
+      "genero": "Fantasía / Animación",
+      "duracion": 134,
+      "sinopsis": "La historia de Helm Hammerhand, el rey de Rohan, y el origen de la fortaleza conocida como Casco de Helm.",
+      "clasificacion": "PG-13",
+      "imagen": "https://cineycine.com/wp-content/uploads/2013/11/el-retorno-del-rey-poster.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Gladiador II",
+      "genero": "Acción / Drama",
+      "duracion": 148,
+      "sinopsis": "Décadas después de los eventos del original, un nuevo guerrero se alza contra el Imperio Romano.",
+      "clasificacion": "R",
+      "imagen": "https://s3.amazonaws.com/rtvc-assets-senalcolombia.gov.co/s3fs-public/inline-images/gladiador-2-elenco-estreno-criticas-sinopsis-donde-se-grabo-1.jpg"
+    },
+    {
+      "titulo": "fast and furious 2",
+      "genero": "Ciencia Ficción",
+      "duracion": 107,
+      "sinopsis": "La saga Rápidos y Furiosos sigue a un grupo de corredores callejeros liderado por Dominic Toretto, quienes se convierten en un equipo de espías internacionales de élite",
+      "clasificacion": "G",
+      "imagen": "https://www.streetmachine.com.au/wp-content/uploads/2023/07/2-fast-2-furious-1896.jpg",
+      "id": 5
+    },
+    {
+      "titulo": "Gigantes de acero",
+      "genero": "Acción",
+      "duracion": 180,
+      "sinopsis": "asdadfadasfasf",
+      "clasificacion": "G",
+      "imagen": "https://www.enter.co/wp-content/uploads/2022/01/Gigantes-de-Acero-Disney-768x432.jpg",
+      "id": 6
+    }
+  ],
+  "salas": [
+    {
+      "id": 1,
+      "nombre": "Sala 1 - IMAX",
+      "capacidad": 200
+    },
+    {
+      "id": 2,
+      "nombre": "Sala 2 - 3D Premium",
+      "capacidad": 150
+    },
+    {
+      "id": 3,
+      "nombre": "Sala 3 - VIP",
+      "capacidad": 60
+    },
+    {
+      "id": 4,
+      "nombre": "Sala 4 - Standard",
+      "capacidad": 120
+    }
+  ],
+  "funciones": [
+    {
+      "id": 1,
+      "peliculaId": 1,
+      "salaId": 1,
+      "fecha": "2026-06-10",
+      "hora": "14:00",
+      "precio": 22000,
+      "capacidadTotal": 200,
+      "cuposDisponibles": 198,
+      "estado": "Activa"
+    },
+    {
+      "id": 4,
+      "peliculaId": 3,
+      "salaId": 4,
+      "fecha": "2026-06-12",
+      "hora": "20:00",
+      "precio": 16000,
+      "capacidadTotal": 120,
+      "cuposDisponibles": 110,
+      "estado": "Activa"
+    },
+    {
+      "id": 5,
+      "peliculaId": 4,
+      "salaId": 1,
+      "fecha": "2026-06-13",
+      "hora": "16:45",
+      "precio": 22000,
+      "capacidadTotal": 200,
+      "cuposDisponibles": 200,
+      "estado": "Activa"
+    },
+    {
+      "peliculaId": 6,
+      "salaId": 2,
+      "fecha": "2026-10-15",
+      "hora": "08:00",
+      "precio": 19000,
+      "estado": "Activa",
+      "capacidadTotal": 150,
+      "cuposDisponibles": 150,
+      "id": 6
+    }
+  ],
+  "reservas": [
+    {
+      "userId": 3,
+      "funcionId": 4,
+      "asientos": 10,
+      "total": 160000,
+      "estado": "Confirmada",
+      "fecha": "2026-06-05",
+      "id": 8
+    }
+  ]
+}
